@@ -47178,10 +47178,10 @@ setreadonly(gg, true)
 				t1113.v68 = v45
 				t1113.Toggle3(v38, t1113.v68)
 				v12 = Window:AddTab({ Name = "Cày Đồ", Icon = "◎" })
-				v13 = Window:AddTab({ Name = "Nhảy Server Cày", Icon = "⇄" })
+				v13 = Window:AddTab({ Name = "Đổi Server Cày", Icon = "⇄" })
 				Window.PriorityTab = Window:AddTab({ Name = "Ưu Tiên", Icon = "≡" })
-				Window.SecretQuestTab = Window:AddTab({ Name = "Tự Động Lên Level 3000", Icon = "▧" })
-				Window.ChristmasTab = Window:AddTab({ Name = "Sự Kiện Giáng Sinh", Icon = "rbxassetid://10734964600" })
+				Window.SecretQuestTab = Window:AddTab({ Name = "Lên Cấp 3000", Icon = "▧" })
+				Window.ChristmasTab = Window:AddTab({ Name = "Sự Kiện Noel", Icon = "rbxassetid://10734964600" })
 				index.Christmas = { Busy = false, GameMotion = false, Rings = {}, Models = {} }
 				Window.ChristmasTab:Section("Hourly Presents")
 				t1113.ChristmasTab = Window.ChristmasTab
@@ -47650,9 +47650,9 @@ setreadonly(gg, true)
 			end
 		end
 
-		v7 = Window:AddTab({ Name = "Nhiệm Vụ Và Vật Phẩm", Icon = "⚔" })
+		v7 = Window:AddTab({ Name = "Nhiệm Vụ & Đồ", Icon = "⚔" })
 		local v17
-		v17 = Window:AddTab({ Name = "Cài Đặt Chiến Đấu", Icon = "⚔" })
+		v17 = Window:AddTab({ Name = "Chiến Đấu", Icon = "⚔" })
 		v12:Section("Weapon & Position")
 		t1113.Dropdown2 = v12.Dropdown
 
@@ -113666,7 +113666,7 @@ setreadonly(gg, true)
 			end
 
 			index.FruitTask = { Skip = {} }
-			v20 = Window:AddTab({ Name = "Trái Ác Quỷ / Đột Kích", Icon = "♣" })
+			v20 = Window:AddTab({ Name = "Trái & Raid", Icon = "♣" })
 			v20:Section("Fruits / Raiding")
 			t1113.v366 = v20:AddParagraph({ Title = "Check Fruit", Text = "Đang kiểm tra..." })
 
@@ -131473,7 +131473,7 @@ setreadonly(gg, true)
 				end
 			end)
 
-			local v29 = Window:AddTab({ Name = "Dịch Chuyển Đảo", Icon = "⌖" })
+			local v29 = Window:AddTab({ Name = "Dịch Chuyển", Icon = "⌖" })
 			v29:Section("Travel - Worlds")
 
 			v29:Button({
@@ -172728,7 +172728,7 @@ setreadonly(gg, true)
 	end)
 
 	local v20
-	v20 = Window:AddTab({ Name = "Webhook Discord", Icon = "♢" })
+	v20 = Window:AddTab({ Name = "Webhook", Icon = "♢" })
 	v20:Section("Webhook settings")
 	t1113.Textbox2 = v20.Textbox
 
@@ -178247,7 +178247,7 @@ setreadonly(gg, true)
 
 	task.wait()
 	getgenv().IsScriptLoading = false
-	Window:AddSettingsTab({ Name = "Cài Đặt Giao Diện", Icon = "rbxassetid://101463883805422" })
+	Window:AddSettingsTab({ Name = "Giao Diện", Icon = "rbxassetid://101463883805422" })
 	t1113.fn18()
 
 	Window:Notify({
