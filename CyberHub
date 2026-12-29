@@ -1,3 +1,5 @@
+
+
 local function __geniter(f, s, var)
 	local c = coroutine.wrap(function(a, b, v)
 		coroutine.yield()
@@ -46267,7 +46269,7 @@ setreadonly(gg, true)
 			end)
 
 			do
-				local v38 = Window:AddTab({ Name = "Server", Icon = "▤" })
+				local v38 = Window:AddTab({ Name = "Máy Chủ", Icon = "▤" })
 
 				v38:Section("Chức Năng Server")
 				t1113.v56 = v38:AddParagraph({ Title = "Server Uptime", Text = "Đang tải dữ liệu..." })
@@ -46608,7 +46610,7 @@ setreadonly(gg, true)
 			end
 
 			local v38
-			v38 = Window:AddTab({ Name = "Shop", Icon = "◆" })
+			v38 = Window:AddTab({ Name = "Cửa Hàng", Icon = "◆" })
 			v38:Section("Melee")
 			tbl2 = {}
 
@@ -47177,11 +47179,11 @@ setreadonly(gg, true)
 				local toggle, v45 = fn10(324398997, "Toggle", tbl5)
 				t1113.v68 = v45
 				t1113.Toggle3(v38, t1113.v68)
-				v12 = Window:AddTab({ Name = "Farm", Icon = "◎" })
-				v13 = Window:AddTab({ Name = "Hop Farm", Icon = "⇄" })
-				Window.PriorityTab = Window:AddTab({ Name = "Priority", Icon = "≡" })
-				Window.SecretQuestTab = Window:AddTab({ Name = "Auto Level 3000", Icon = "▧" })
-				Window.ChristmasTab = Window:AddTab({ Name = "Christmas Event", Icon = "rbxassetid://10734964600" })
+				v12 = Window:AddTab({ Name = "Cày Đồ", Icon = "◎" })
+				v13 = Window:AddTab({ Name = "Nhảy Server Cày", Icon = "⇄" })
+				Window.PriorityTab = Window:AddTab({ Name = "Ưu Tiên", Icon = "≡" })
+				Window.SecretQuestTab = Window:AddTab({ Name = "Tự Động Lên Level 3000", Icon = "▧" })
+				Window.ChristmasTab = Window:AddTab({ Name = "Sự Kiện Giáng Sinh", Icon = "rbxassetid://10734964600" })
 				index.Christmas = { Busy = false, GameMotion = false, Rings = {}, Models = {} }
 				Window.ChristmasTab:Section("Hourly Presents")
 				t1113.ChristmasTab = Window.ChristmasTab
@@ -47650,9 +47652,9 @@ setreadonly(gg, true)
 			end
 		end
 
-		v7 = Window:AddTab({ Name = "Quest And Item", Icon = "⚔" })
+		v7 = Window:AddTab({ Name = "Nhiệm Vụ Và Vật Phẩm", Icon = "⚔" })
 		local v17
-		v17 = Window:AddTab({ Name = "Combat Settings", Icon = "⚔" })
+		v17 = Window:AddTab({ Name = "Cài Đặt Chiến Đấu", Icon = "⚔" })
 		v12:Section("Weapon & Position")
 		t1113.Dropdown2 = v12.Dropdown
 
@@ -100356,7 +100358,7 @@ setreadonly(gg, true)
 		end
 
 		local v26
-		v26 = Window:AddTab({ Name = "Stack Farming", Icon = "✎" })
+		v26 = Window:AddTab({ Name = "Cày Theo Nhóm", Icon = "✎" })
 		v26:Section("Quest Farming")
 		t1113.Toggle61 = v26.Toggle
 
@@ -101286,7 +101288,7 @@ setreadonly(gg, true)
 				"Carnivore Bait",
 			}
 
-			v16 = Window:AddTab({ Name = "Fishing/Slap Fish", Icon = "⚓" })
+			v16 = Window:AddTab({ Name = "Câu Cá/Vả Cá", Icon = "⚓" })
 			local net = replicated:WaitForChild("Modules"):WaitForChild("Net")
 			t1113.FishReplicated = replicated:WaitForChild("FishReplicated")
 			t1113.FishingRequest = t1113.FishReplicated:FindFirstChild("FishingRequest")
@@ -106112,7 +106114,7 @@ setreadonly(gg, true)
 		end)
 
 		local v18
-		v18 = Window:AddTab({ Name = "Esp", Icon = "◉" })
+		v18 = Window:AddTab({ Name = "ESP", Icon = "◉" })
 		v18:Section("ESP/Định Vị")
 		t1113.Toggle81 = v18.Toggle
 		local n9
@@ -113666,7 +113668,7 @@ setreadonly(gg, true)
 			end
 
 			index.FruitTask = { Skip = {} }
-			v20 = Window:AddTab({ Name = "Fruits / Raid", Icon = "♣" })
+			v20 = Window:AddTab({ Name = "Trái Ác Quỷ / Đột Kích", Icon = "♣" })
 			v20:Section("Fruits / Raiding")
 			t1113.v366 = v20:AddParagraph({ Title = "Check Fruit", Text = "Đang kiểm tra..." })
 
@@ -131473,7 +131475,7 @@ setreadonly(gg, true)
 				end
 			end)
 
-			local v29 = Window:AddTab({ Name = "Teleport Island", Icon = "⌖" })
+			local v29 = Window:AddTab({ Name = "Dịch Chuyển Đảo", Icon = "⌖" })
 			v29:Section("Travel - Worlds")
 
 			v29:Button({
@@ -131616,7 +131618,7 @@ setreadonly(gg, true)
 			end
 		end)
 
-		v11 = Window:AddTab({ Name = "Stats", Icon = "▥" })
+		v11 = Window:AddTab({ Name = "Chỉ Số", Icon = "▥" })
 		v11:Section("Stats Configuration")
 		n5 = n16 + v5
 		t1113.Slider12 = v11.Slider
@@ -152043,7 +152045,7 @@ setreadonly(gg, true)
 				v465 = nil
 			end
 
-			v15 = Window:AddTab({ Name = "Sea Event", Icon = "✦" })
+			v15 = Window:AddTab({ Name = "Sự Kiện Biển", Icon = "✦" })
 
 			if World3 then
 				local _L = {}
@@ -171626,7 +171628,7 @@ setreadonly(gg, true)
 	local v19
 
 	do
-		v19 = Window:AddTab({ Name = "Settings", Icon = "⚙" })
+		v19 = Window:AddTab({ Name = "Cài Đặt", Icon = "⚙" })
 		v19:Section("Config")
 		t1113.Dropdown35 = v19.Dropdown
 
@@ -172728,7 +172730,7 @@ setreadonly(gg, true)
 	end)
 
 	local v20
-	v20 = Window:AddTab({ Name = "Discord Webhook", Icon = "♢" })
+	v20 = Window:AddTab({ Name = "Webhook Discord", Icon = "♢" })
 	v20:Section("Webhook settings")
 	t1113.Textbox2 = v20.Textbox
 
@@ -178247,7 +178249,7 @@ setreadonly(gg, true)
 
 	task.wait()
 	getgenv().IsScriptLoading = false
-	Window:AddSettingsTab({ Name = "UI Settings", Icon = "rbxassetid://101463883805422" })
+	Window:AddSettingsTab({ Name = "Cài Đặt Giao Diện", Icon = "rbxassetid://101463883805422" })
 	t1113.fn18()
 
 	Window:Notify({
